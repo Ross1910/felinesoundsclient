@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "mrmadspy.felinesoundsclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityStepSoundMixin",
+    "PlayerStepSoundMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

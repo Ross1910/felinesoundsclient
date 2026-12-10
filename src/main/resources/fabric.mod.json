@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "felinesoundsclient",
+  "version": "1.0",
+  "name": "FelineSoundsClient",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/felinesoundsclient/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "mrmadspy.felinesoundsclient.client.FelinesoundsclientClient"
+    ],
+    "main": [
+      "mrmadspy.felinesoundsclient.Felinesoundsclient"
+    ]
+  },
+  "mixins": [
+    "felinesoundsclient.mixins.json",
+    {
+      "config": "felinesoundsclient.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11"
+  }
+}

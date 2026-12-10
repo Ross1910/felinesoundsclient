@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "mrmadspy.felinesoundsclient.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlaySoundFromEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
