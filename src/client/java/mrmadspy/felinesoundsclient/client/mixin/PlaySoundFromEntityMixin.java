@@ -23,19 +23,19 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Environment(EnvType.CLIENT)
 @Mixin({ClientPlayNetworkHandler.class})
 public abstract class PlaySoundFromEntityMixin {
-   @Inject(
-           method = {"onPlaySoundFromEntity"},
-           at = {@At("HEAD")},
-           cancellable = true
-   )
-   private void felinesoundsclient$muteRemoteEntityStepSounds(PlaySoundFromEntityS2CPacket packet, CallbackInfo ci) {
-      int entityId = packet.getEntityId();
-      if (FelineMuteState.isMuted(entityId)) {
-         if (isStepSound(packet.getSound())) {
-            ci.cancel();
-         }
-      }
-   }
+//   @Inject(
+//           method = {"onPlaySoundFromEntity"},
+//           at = {@At("HEAD")},
+//           cancellable = true
+//   )
+//   private void felinesoundsclient$muteRemoteEntityStepSounds(PlaySoundFromEntityS2CPacket packet, CallbackInfo ci) {
+//      int entityId = packet.getEntityId();
+//      if (FelineMuteState.isMuted(entityId)) {
+//         if (isStepSound(packet.getSound())) {
+//            ci.cancel();
+//         }
+//      }
+//   }
 
    @Inject(
            method = {"onPlaySound"},
