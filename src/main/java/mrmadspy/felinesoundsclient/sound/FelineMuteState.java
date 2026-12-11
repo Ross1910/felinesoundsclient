@@ -31,10 +31,10 @@ public final class FelineMuteState {
 
    public static boolean hasMutedEntityNear(World world, double x, double y, double z, double radius) {
       double r2 = radius * radius;
-      IntIterator var11 = MUTED.iterator();
+      IntIterator iterator = MUTED.iterator();
 
-      while(var11.hasNext()) {
-         int id = (Integer)var11.next();
+      while(iterator.hasNext()) {
+         int id = iterator.next();
          Entity e = world.getEntityById(id);
          if (e != null && e.squaredDistanceTo(x, y, z) <= r2) {
             return true;

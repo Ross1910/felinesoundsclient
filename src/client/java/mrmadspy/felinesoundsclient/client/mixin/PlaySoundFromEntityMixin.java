@@ -41,10 +41,6 @@ public abstract class PlaySoundFromEntityMixin {
            cancellable = true
    )
    private void felinesoundsclient$mutePositionalStepSounds(PlaySoundS2CPacket packet, CallbackInfo ci) {
-//      LoggerFactory.getLogger("RossTest").info("-----NEW SOUND-----");
-//      LoggerFactory.getLogger("RossTest").info(packet.getSound().getIdAsString());
-//      LoggerFactory.getLogger("RossTest").info(packet.getSound().value().toString());
-//      LoggerFactory.getLogger("RossTest").info(packet.getSound().);
       if (isStepSound(packet.getSound())) {
          MinecraftClient mc = MinecraftClient.getInstance();
          ClientWorld world = mc.world;
