@@ -48,7 +48,7 @@ public abstract class PlaySoundFromEntityMixin {
             double x = packet.getX();
             double y = packet.getY();
             double z = packet.getZ();
-            if (FelineMuteState.hasMutedEntityNear(world, x, y, z, (double)1.0F)) {
+            if (FelineMuteState.hasMutedEntityNear(world, x, y, z, (double)2.0F)) {
                ci.cancel();
             }
 
