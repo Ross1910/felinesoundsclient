@@ -12,6 +12,7 @@ import net.minecraft.client.world.ClientWorld;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.registry.Registries;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -32,7 +33,7 @@ public abstract class PlaySoundFromEntityMixin {
             double x = packet.getX();
             double y = packet.getY();
             double z = packet.getZ();
-            if (FelineMuteState.hasMutedEntityNear(world, x, y, z, (double)2.0F)) {
+            if (FelineMuteState.hasMutedEntityNear(world, x, y, z,2.0F)) {
                ci.cancel();
             }
 
@@ -40,6 +41,7 @@ public abstract class PlaySoundFromEntityMixin {
       }
    }
 
+   @Unique
    private static boolean isStepSound(RegistryEntry<SoundEvent> soundEntry) {
       SoundEvent sound = soundEntry.value();
       Identifier id = Registries.SOUND_EVENT.getId(sound);
