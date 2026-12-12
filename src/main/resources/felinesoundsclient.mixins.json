@@ -4,6 +4,7 @@
   "package": "mrmadspy.felinesoundsclient.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "PlayerStepSoundMixin",
     "EntityStepSoundMixin"
   ],
   "injectors": {
